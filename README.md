@@ -11,6 +11,22 @@ AquaFlow is an end-to-end IoT system for monitoring water/tank conditions. It in
 
 ---
 
+## Screenshots
+
+### Customer app
+
+![Customer mobile app: tank monitoring, ordering, auto-order schedule and live tracking](assets/TakerApp1.png)
+
+### Driver app
+
+![Driver mobile app: dashboard, deliveries, earnings and delivery map](assets/TakerApp2.png)
+
+### Admin dashboard
+
+![Admin web dashboard: overview, users, drivers and orders](assets/TakerApp3.png)
+
+---
+
 ## Architecture (how everything works)
 
 ### Data flow (high level)
