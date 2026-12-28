@@ -1,5 +1,7 @@
 # AquaFlow
 
+![AquaFlow architecture: tank device to AWS IoT Core to backend API, with MongoDB storage and mobile and web clients](assets/architecture.svg)
+
 AquaFlow is an end-to-end IoT system for monitoring water/tank conditions. It includes:
 
 - **Firmware (device)** that reads sensors (humidity, temperature, **distance/tank level**) and publishes readings to the cloud
